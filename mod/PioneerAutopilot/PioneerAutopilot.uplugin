@@ -1,0 +1,34 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "0.1.0",
+	"SemVersion": "0.1.0",
+	"GameVersion": ">=520140",
+	"FriendlyName": "Pioneer Autopilot",
+	"Description": "AI-player bridge for Satisfactory 1.2: a local HTTP JSON API that drives your own pioneer, accepts /ai chat commands, and lets an external Python agent play toward available goals.",
+	"Category": "Gameplay",
+	"CreatedBy": "Sora Shigotaku",
+	"CreatedByURL": "",
+	"DocsURL": "",
+	"MarketplaceURL": "",
+	"SupportURL": "",
+	"CanContainContent": false,
+	"IsBetaVersion": true,
+	"IsExperimentalVersion": true,
+	"Installed": false,
+	"RequiredOnRemote": false,
+	"Plugins": [
+		{
+			"Name": "SML",
+			"Enabled": true,
+			"SemVersion": "^3.12.1"
+		}
+	],
+	"Modules": [
+		{
+			"Name": "PioneerAutopilot",
+			"Type": "Runtime",
+			"LoadingPhase": "Default"
+		}
+	]
+}

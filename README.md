@@ -6,7 +6,7 @@ I'm building a Satisfactory mod with a long-term goal: a pioneer that can play t
 
 I'm starting with gathering resources, recovering when stuck, and working toward the HUB. I want the pioneer to play by the same rules I do: craft at the bench, turn parts in at the HUB terminal, and let the player take over at any time. The 20-ore fresh start is an intentional mod rule, not a claim about vanilla.
 
-This is a separate project from PreModViewer. The public repo currently contains this guide, not an installable release. Another long-term goal is to submit a tested Windows beta to the Satisfactory Mod Repository.
+The public repo contains a source snapshot, not an installable release. See [Setup](SETUP.md) for build steps and [Contributing](CONTRIBUTING.md) for making changes. Another long-term goal is to submit a tested Windows beta to the Satisfactory Mod Repository.
 
 ## Contributing
 
