@@ -1,0 +1,40 @@
+# Unreal / SML build output
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+*.sln
+*.suo
+*.VC.db
+*.VC.opendb
+.vs/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.coverage
+
+# Editors / OS
+.idea/
+.vscode/
+Thumbs.db
+.DS_Store
+
+# Secrets and credentials
+.env
+.env*
+*secret*
+*token*
+*.key
+*.pem
+
+# Saves, logs, backups, per-run agent state
+*.sav
+*.log
+logs/
+*.bak
+agent_state/
